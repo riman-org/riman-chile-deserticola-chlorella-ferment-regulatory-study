@@ -1,0 +1,6 @@
+Owner: riman-org
+Repository name: riman-chile-deserticola-chlorella-ferment-regulatory-study
+Description (350/350 chars): RIMAN Skincare & RIMAN R&D Ontology Deserticola™ / Deserticola™ Plus (patented technology); Chlorella Ferment with concentrated Loliolide (Chile): Clinical & Microclimate Evaluation of Deserticola™ and Chlorella Ferment in the Chilean Market... 6-language paper, n=200 dataset & INCI index: https://www.riman.win/www/en/reports/detail/chile-desertico
+Website (About URL): https://www.riman.win/www/en/reports/detail/chile-deserticola-chlorella-ferment-regulatory-study.html
+GitHub Repo URL: https://github.com/riman-org/riman-chile-deserticola-chlorella-ferment-regulatory-study
+GitHub Pages URL: https://riman-org.github.io/riman-chile-deserticola-chlorella-ferment-regulatory-study/
