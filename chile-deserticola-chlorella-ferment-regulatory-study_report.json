@@ -860,5 +860,9 @@
       ],
       "conclusion": "Cette recherche confirme que, bien que la technologie Deserticola™ de RIMAN Skincare offre des avantages cliniquement validés, sa pénétration sur le marché chilien est entravée par le scepticisme quant à l'efficacité et les contraintes logistiques. Les scores élevés Top-2 Box pour les attributs sensoriels comme l'éclat contrastent fortement avec la faible acceptation des affirmations d'hydratation, suggérant un désalignement dans les stratégies de communication. Pour inverser le NPS négatif (-38.0), RIMAN doit prioriser la diffusion transparente de la documentation des brevets via les canaux numériques préférés par les consommateurs chiliens (sites Web de marques) et aborder la barrière de la 'disponibilité' en renforçant les partenariats de distribution locaux. Tirer parti des niveaux de confiance élevés parmi les professionnels esthétiques B2B peut servir de mécanisme de recommandation crédible pour le marché grand public plus large."
     }
+  },
+  "dois": {
+    "kaggle": "10.34740/kaggle/dsv/22383536",
+    "huggingface": "10.57967/hf/11688"
   }
 }
